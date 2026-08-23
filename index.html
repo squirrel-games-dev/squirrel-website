@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Squirrel – Das Spiel</title>
+<style>
+  :root {
+    --forest-green: #2d5a3d;
+    --forest-light: #4a8b5c;
+    --cream: #f7f3e9;
+    --text: #2b2b2b;
+    --accent: #e8a33d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, var(--forest-green), var(--forest-light));
+    color: white;
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+  }
+  nav {
+    background: white;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  }
+  nav a {
+    color: var(--forest-green);
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: 600;
+  }
+  nav a:hover { text-decoration: underline; }
+  main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+  }
+  .feature {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+  .feature h3 {
+    color: var(--forest-green);
+    margin-bottom: 0.5rem;
+  }
+  footer {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    color: #777;
+    font-size: 0.9rem;
+  }
+  .accent { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🐿️ Squirrel</h1>
+  <p>Spring, gleite und sammle Eicheln – so weit du kommst.</p>
+</header>
+
+<nav>
+  <a href="index.html">Start</a>
+  <a href="impressum.html">Impressum</a>
+  <a href="datenschutz.html">Datenschutz</a>
+</nav>
+
+<main>
+  <div class="feature">
+    <h3>Über das Spiel</h3>
+    <p>Squirrel ist ein minimalistisches Arcade-Spiel: Dein Flughörnchen springt von Ast zu Ast – mit einem zweiten Tap breitest du die Arme aus und gleitest noch ein Stück weiter. Wie weit schaffst du es?</p>
+  </div>
+  <div class="feature">
+    <h3>Verschiedene Welten</h3>
+    <p>Erlebe den Wald in unterschiedlichen Themen – von Winter bis Herbst, mit eigener Optik, eigenen Sammelobjekten und eigener Musik.</p>
+  </div>
+  <div class="feature">
+    <h3>Support</h3>
+    <p>Fragen, Feedback oder ein Problem gefunden? Schreib uns einfach: <a href="mailto:squirrel.games@gmx.de" class="accent">squirrel.games@gmx.de</a></p>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 Finn Elfers &middot; <a href="impressum.html">Impressum</a> &middot; <a href="datenschutz.html">Datenschutz</a></p>
+</footer>
+
+</body>
+</html>
